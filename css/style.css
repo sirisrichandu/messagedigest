@@ -1,0 +1,43 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+.container{
+background:white;
+width:600px;
+margin:auto;
+margin-top:40px;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+input{
+width:80%;
+padding:10px;
+}
+
+select{
+padding:8px;
+}
+
+button{
+padding:10px 15px;
+margin:5px;
+cursor:pointer;
+background:#3498db;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+#result{
+font-size:18px;
+font-weight:bold;
+}
